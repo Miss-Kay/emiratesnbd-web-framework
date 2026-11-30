@@ -24,6 +24,27 @@ export interface SiteProfile {
    */
   volatileQueryParams: string[];
   /**
+   * Links whose PRESENCE on the home page is merchandising, not structure.
+   *
+   * Ported from the Vodacom suite, which learned it first. The home page
+   * carries a dining-deals carousel, a promotions rail, a newsroom strip and
+   * a "popular help topics" block, all of which are SUPPOSED to rotate. The
+   * baseline could not tell that from a lost journey, so on 25 and 28
+   * November 2026 the suite went red on 26 missing links: seven expired
+   * Bon Appétit offers, three news items, three promotions and a YouTube
+   * video among them — every one still live at its URL. (The other 13 were
+   * real structural changes to the nav and were re-baselined on purpose.)
+   *
+   * A link matching one of these is reported (ROTATED) when it disappears,
+   * never failed. Everything else — the nav, the footer, product and card
+   * pages, every help article — is structure and still fails.
+   *
+   * Classified by URL SHAPE. Each pattern needs a slug after its section,
+   * so the section landing pages themselves (/en/deals, /en/promotions,
+   * /en/media-center, /en/help-and-support) stay structural.
+   */
+  volatileLinkPatterns: RegExp[];
+  /**
    * Hosts a link check must never follow, whatever a page links to.
    *
    * online.emiratesnbd.com is the authenticated banking portal: fetching it
@@ -85,6 +106,23 @@ export const emiratesNbdUAE: SiteProfile = {
   entryPath: '/en',
   locale: 'en-AE',
   volatileQueryParams: ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'gclid', 'icid'],
+  volatileLinkPatterns: [
+    // One offer in a deals programme: /en/deals/bon-appetit/biella.
+    /emiratesnbd\.com\/en\/deals\/[^/?#]+\/[^/?#]+/i,
+    // One promotion: /en/promotions/centara-maldives-escape.
+    /emiratesnbd\.com\/en\/promotions\/[^/?#]+/i,
+    // One press release in the newsroom strip.
+    /emiratesnbd\.com\/en\/media-center\/[^/?#]+/i,
+    // NOT /en/help-and-support/<article>. It looks like rotating content —
+    // a handful of articles sit in a "popular topics" block in the body —
+    // but ~97 of the page's help-article anchors are the HEADER mega-menu.
+    // Classifying the URL shape as volatile would unguard the whole Help
+    // nav while the suite stayed green. Help articles stay structural.
+    // Dated service notices: /en/important-notice-mar-update.
+    /emiratesnbd\.com\/en\/important-notice[^/?#]*/i,
+    // An embedded campaign video.
+    /^https?:\/\/(?:youtu\.be|(?:www\.)?youtube\.com)\/(?:watch|shorts|[A-Za-z0-9_-]{11})/i,
+  ],
   excludedHosts: ['online.emiratesnbd.com'],
   // Three distinct entry points, all reached from product pages:
   //   /en/campaigns/account-opening  — most "Apply now" CTAs

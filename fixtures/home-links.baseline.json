@@ -1,7 +1,7 @@
 {
   "page": "https://www.emiratesnbd.com/en",
-  "capturedAt": "2026-09-08",
-  "linkCount": 339,
+  "capturedAt": "2026-11-28",
+  "linkCount": 333,
   "links": [
     {
       "key": "https://application.emiratesnbd.com/en/kyc",
@@ -34,10 +34,6 @@
     {
       "key": "https://digital.emiratesnbd.com/corporate-kyc/businessonline-login",
       "text": "KYC Support - Update your information"
-    },
-    {
-      "key": "https://lifestyle.emiratesnbd.com/en",
-      "text": "Know more"
     },
     {
       "key": "https://lifestyle.emiratesnbd.com/en/home",
@@ -132,7 +128,7 @@
       "text": "Schedule of Charges – Wealth Management"
     },
     {
-      "key": "https://www.emiratesnbd.com/-/media/enbd/files/bub/faq-dao-new.pdf",
+      "key": "https://www.emiratesnbd.com/-/media/enbd/files/bub/dao-faq.pdf",
       "text": "Frequently Asked Questions"
     },
     {
@@ -352,6 +348,10 @@
       "text": "Business Banking Center Locations"
     },
     {
+      "key": "https://www.emiratesnbd.com/en/brand-assets",
+      "text": "Brand Assets"
+    },
+    {
       "key": "https://www.emiratesnbd.com/en/business-banking",
       "text": "BUSINESS Businesses, SMEs or Self-employed. Banking solutions for all your busin"
     },
@@ -386,6 +386,10 @@
     {
       "key": "https://www.emiratesnbd.com/en/business-banking/treasury",
       "text": "Overview"
+    },
+    {
+      "key": "https://www.emiratesnbd.com/en/business-banking/vip-privilege",
+      "text": "VIP Privilege Programme"
     },
     {
       "key": "https://www.emiratesnbd.com/en/business-banking/ways-to-bank/phone-banking",
@@ -432,6 +436,10 @@
       "text": "Apply for a loan now"
     },
     {
+      "key": "https://www.emiratesnbd.com/en/campaigns/pl-mega-cashback",
+      "text": "Know more"
+    },
+    {
       "key": "https://www.emiratesnbd.com/en/campaigns/private-banking-contact-us",
       "text": "Contact Us"
     },
@@ -441,7 +449,7 @@
     },
     {
       "key": "https://www.emiratesnbd.com/en/campaigns/skywards-compare",
-      "text": "Know more"
+      "text": "Skywards compare"
     },
     {
       "key": "https://www.emiratesnbd.com/en/campaigns/trade-for-free",
@@ -449,7 +457,7 @@
     },
     {
       "key": "https://www.emiratesnbd.com/en/campaigns/transfer-your-salary-earn-more",
-      "text": "Apply now"
+      "text": "Salary transfer offer"
     },
     {
       "key": "https://www.emiratesnbd.com/en/campaigns/united-against-fraud",
@@ -530,10 +538,6 @@
     {
       "key": "https://www.emiratesnbd.com/en/cards/prepaid-cards",
       "text": "Prepaid Cards"
-    },
-    {
-      "key": "https://www.emiratesnbd.com/en/cards/prepaid-cards/globalcash-card",
-      "text": "GlobalCash Card"
     },
     {
       "key": "https://www.emiratesnbd.com/en/cards/rewards",
@@ -620,48 +624,56 @@
       "text": "Deals by Emirates NBD"
     },
     {
-      "key": "https://www.emiratesnbd.com/en/deals/bon-appetit/aether-w-dubai-the-palm",
-      "text": "25% Aether - W Dubai The Palm"
-    },
-    {
-      "key": "https://www.emiratesnbd.com/en/deals/bon-appetit/akira-back-w-dubai-the-palm",
-      "text": "25% Akira Back"
-    },
-    {
       "key": "https://www.emiratesnbd.com/en/deals/bon-appetit/amalfi-palazzo-versace-dubai",
-      "text": "20% Amalfi - Palazzo Versace Dubai CUISINE Fine Dining CATEGORY Family Friendly"
+      "text": "20% Amalfi - Palazzo Versace Dubai"
     },
     {
       "key": "https://www.emiratesnbd.com/en/deals/bon-appetit/aqua-pool-terrace",
       "text": "20% Aqua Pool Terrace"
     },
     {
-      "key": "https://www.emiratesnbd.com/en/deals/bon-appetit/biella",
-      "text": "20% Biella"
+      "key": "https://www.emiratesnbd.com/en/deals/bon-appetit/bombay-brasserie",
+      "text": "20% Bombay Brasserie (RESTAURANT) CUISINE Indian CATEGORY Family Friendly"
     },
     {
       "key": "https://www.emiratesnbd.com/en/deals/bon-appetit/enigma-palazzo-versace-dubai",
-      "text": "20% Enigma - Palazzo Versace Dubai"
+      "text": "20% Enigma - Palazzo Versace Dubai CUISINE Fine Dining CATEGORY Family Friendly"
     },
     {
       "key": "https://www.emiratesnbd.com/en/deals/bon-appetit/fish-market",
       "text": "25% Fish Market"
     },
     {
-      "key": "https://www.emiratesnbd.com/en/deals/bon-appetit/oliwino-w-dubai-the-palm",
-      "text": "25% Oliwino - W Dubai The Palm CUISINE Mediterranean CATEGORY Family Friendly"
+      "key": "https://www.emiratesnbd.com/en/deals/bon-appetit/lobby-lounge-al-habtoor-city",
+      "text": "20% Lobby Lounge"
     },
     {
-      "key": "https://www.emiratesnbd.com/en/deals/bon-appetit/printania-restaurant",
-      "text": "15% PRINTANIA RESTAURANT"
+      "key": "https://www.emiratesnbd.com/en/deals/bon-appetit/market-24-hyatt-regency-dubai-creek-heights",
+      "text": "20% Market 24 - Hyatt Regency Dubai Creek Heights"
     },
     {
-      "key": "https://www.emiratesnbd.com/en/deals/bon-appetit/the-red-lion-metropolitan-hotel",
-      "text": "20% The Red Lion - Metropolitan Hotel"
+      "key": "https://www.emiratesnbd.com/en/deals/bon-appetit/sabaa",
+      "text": "20% Sabaa"
+    },
+    {
+      "key": "https://www.emiratesnbd.com/en/deals/bon-appetit/v-deck",
+      "text": "20% V Deck"
+    },
+    {
+      "key": "https://www.emiratesnbd.com/en/deals/bon-appetit/zoco",
+      "text": "20% Zoco"
+    },
+    {
+      "key": "https://www.emiratesnbd.com/en/dubai-it",
+      "text": "Know more"
     },
     {
       "key": "https://www.emiratesnbd.com/en/emirates-nbd-gold",
       "text": "Invest in Emirates NBD Gold"
+    },
+    {
+      "key": "https://www.emiratesnbd.com/en/emirates-nbd-pay",
+      "text": "Emirates NBD Pay"
     },
     {
       "key": "https://www.emiratesnbd.com/en/emirati",
@@ -673,19 +685,11 @@
     },
     {
       "key": "https://www.emiratesnbd.com/en/foreign-exchange",
-      "text": "Foreign Exchange"
+      "text": "Learn more about our Foreign Exchange services"
     },
     {
       "key": "https://www.emiratesnbd.com/en/foreign-exchange?source=quick-search",
       "text": "Foreign Exchange Services"
-    },
-    {
-      "key": "https://www.emiratesnbd.com/en/foreign-exchange/directremit",
-      "text": "DirectRemit"
-    },
-    {
-      "key": "https://www.emiratesnbd.com/en/foreign-exchange/western-union",
-      "text": "Western Union"
     },
     {
       "key": "https://www.emiratesnbd.com/en/help-and-support",
@@ -796,16 +800,8 @@
       "text": "Read more"
     },
     {
-      "key": "https://www.emiratesnbd.com/en/help-and-support/exchange-foreign-currency",
-      "text": "Exchange foreign currency"
-    },
-    {
       "key": "https://www.emiratesnbd.com/en/help-and-support/financial-benefits-on-your-card",
       "text": "Financial benefits on your card"
-    },
-    {
-      "key": "https://www.emiratesnbd.com/en/help-and-support/foreign-currency-accounts",
-      "text": "Foreign currency accounts"
     },
     {
       "key": "https://www.emiratesnbd.com/en/help-and-support/help-with-inactive-or-dormant-accounts",
@@ -828,16 +824,8 @@
       "text": "Get support for your loans"
     },
     {
-      "key": "https://www.emiratesnbd.com/en/help-and-support/making-a-western-union-transfer",
-      "text": "Making a Western Union transfer"
-    },
-    {
       "key": "https://www.emiratesnbd.com/en/help-and-support/manage-your-credit-card-limits",
       "text": "Manage your credit card limits"
-    },
-    {
-      "key": "https://www.emiratesnbd.com/en/help-and-support/manage-your-payment-and-transfer-beneficiaries",
-      "text": "Adding or removing a digital banking beneficiary"
     },
     {
       "key": "https://www.emiratesnbd.com/en/help-and-support/managing-your-account",
@@ -873,7 +861,7 @@
     },
     {
       "key": "https://www.emiratesnbd.com/en/help-and-support/transfers-and-payments",
-      "text": "Get support for your transfers"
+      "text": "The easiest ways to transfer money and make your payments"
     },
     {
       "key": "https://www.emiratesnbd.com/en/help-and-support/understanding-your-rewards",
@@ -892,12 +880,8 @@
       "text": "Using DirectRemit"
     },
     {
-      "key": "https://www.emiratesnbd.com/en/help-and-support/using-fastpay-to-send-and-receive-money",
-      "text": "FastPay"
-    },
-    {
       "key": "https://www.emiratesnbd.com/en/help-and-support/ways-of-banking",
-      "text": "Ways of banking"
+      "text": "Get support for your digital banking needs"
     },
     {
       "key": "https://www.emiratesnbd.com/en/help-and-support/what-you-can-do-with-mobile-banking",
@@ -910,10 +894,6 @@
     {
       "key": "https://www.emiratesnbd.com/en/help-and-support/your-debt-burden-ratio",
       "text": "Your debt burden ratio"
-    },
-    {
-      "key": "https://www.emiratesnbd.com/en/important-notice-mar-update",
-      "text": "Learn more"
     },
     {
       "key": "https://www.emiratesnbd.com/en/innovation",
@@ -1064,16 +1044,20 @@
       "text": "Media Center"
     },
     {
-      "key": "https://www.emiratesnbd.com/en/media-center/emirates-nbd-drives-uaes-decarbonisation-shift",
-      "text": "17.08.2026 Emirates NBD drives UAE's decarbonisation shift by pioneering the UAE"
+      "key": "https://www.emiratesnbd.com/en/media-center/dubai-islamic-bank-pjsc-and-emirates-nbd-bank-pjsc-sign-agreement",
+      "text": "25.11.2026 Dubai Islamic Bank PJSC and Emirates NBD Bank PJSC sign agreement for"
     },
     {
-      "key": "https://www.emiratesnbd.com/en/media-center/emirates-nbd-marks-emirati-womens-day-through-banat-zayed-campaign",
-      "text": "03.09.2026 Emirates NBD marks Emirati Women’s Day through ‘Banat Zayed’ campaign"
+      "key": "https://www.emiratesnbd.com/en/media-center/emirates-nbd-earns-triple-recognition-for-ai",
+      "text": "19.11.2026 Emirates NBD earns triple recognition for AI-powered banking at Globa"
     },
     {
-      "key": "https://www.emiratesnbd.com/en/media-center/emirates-nbd-signs-mou-with-american-hospital-dubai-and-mohamed-and-obaid-almulla-group",
-      "text": "18.08.2026 Emirates NBD signs MoU with American Hospital Dubai and Mohamed & Oba"
+      "key": "https://www.emiratesnbd.com/en/media-center/emirates-nbd-successfully-concludes-aed-385-million-bilateral-financing",
+      "text": "23.11.2026 Emirates NBD successfully concludes  385 million bilateral financing"
+    },
+    {
+      "key": "https://www.emiratesnbd.com/en/media-center/maktoum-bin-mohammed-visits-emirates-nbd-group",
+      "text": "Know more"
     },
     {
       "key": "https://www.emiratesnbd.com/en/priority-banking",
@@ -1164,19 +1148,19 @@
       "text": "Know more"
     },
     {
-      "key": "https://www.emiratesnbd.com/en/promotions/centara-maldives-escape",
-      "text": "Know more"
+      "key": "https://www.emiratesnbd.com/en/promotions/earn-higher-interest-with-new-money",
+      "text": "know more"
     },
     {
-      "key": "https://www.emiratesnbd.com/en/promotions/earn-higher-interest-with-new-money",
-      "text": "Learn more"
+      "key": "https://www.emiratesnbd.com/en/promotions/marriot-bonvoy-november",
+      "text": "Know more"
     },
     {
       "key": "https://www.emiratesnbd.com/en/promotions/mastercard-trip-com-discount",
       "text": "Know more"
     },
     {
-      "key": "https://www.emiratesnbd.com/en/promotions/mcarthurglen-summer-shopping-perks",
+      "key": "https://www.emiratesnbd.com/en/promotions/payroll-cashback",
       "text": "Know more"
     },
     {
@@ -1224,16 +1208,16 @@
       "text": "FATCA & CRS"
     },
     {
+      "key": "https://www.emiratesnbd.com/en/uae-e-invoicing",
+      "text": "e-Invoicing"
+    },
+    {
       "key": "https://www.emiratesnbd.com/en/ways-of-banking",
       "text": "Ways of Banking"
     },
     {
       "key": "https://www.emiratesnbd.com/en/ways-of-banking/mobile-banking",
       "text": "Mobile Banking"
-    },
-    {
-      "key": "https://www.emiratesnbd.com/en/ways-of-banking/mobile-banking/aani-instant-payment-service",
-      "text": "Aani - Instant Payments Service"
     },
     {
       "key": "https://www.emiratesnbd.com/en/ways-of-banking/mobile-banking/start-investing-on-enbdx",
@@ -1276,10 +1260,6 @@
       "text": "Plan for the future"
     },
     {
-      "key": "https://www.emiratesnbd.com/fraud",
-      "text": "Learn more"
-    },
-    {
       "key": "https://www.emiratesnbd.sg/ar",
       "text": "عربي"
     },
@@ -1316,10 +1296,6 @@
       "text": "Brokerage"
     },
     {
-      "key": "https://www.emiratesnbdsecurities.com/en/start-trading/emirates-nbd-services/know-when-to-go-creative",
-      "text": "Learn more"
-    },
-    {
       "key": "https://www.enbdreit.com/ar/",
       "text": "عربي"
     },
@@ -1348,12 +1324,12 @@
       "text": "عربي"
     },
     {
-      "key": "https://www.youtube.com/user/EmiratesNBDChannel",
-      "text": "social icons"
+      "key": "https://www.youtube.com/playlist?list=PLIveuSYpqDM4",
+      "text": "Know more"
     },
     {
-      "key": "https://youtu.be/YQj8bRh0Hlc?si=dOO91CR1kV7hECHY",
-      "text": "Watch now"
+      "key": "https://www.youtube.com/user/EmiratesNBDChannel",
+      "text": "social icons"
     },
     {
       "key": "https://youtube.com/playlist?list=PL38eg_9ofa1K6gWumZa3kyQF5-wKRkbEa&si=BQT7UrJDd8ZeHAMU",

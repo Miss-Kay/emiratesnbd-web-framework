@@ -19,7 +19,9 @@ import {
   loadBaseline,
   saveBaseline,
   toBaseline,
+  volatileLinkMatcher,
 } from '../utils/linkBaseline';
+import { site } from '../fixtures/siteProfile';
 
 /**
  * Any page whose links are being checked. Deliberately not tied to one URL:
@@ -92,16 +94,20 @@ export class LinkScanPage extends BasePage {
     if (isUpdateRun()) {
       saveBaseline(baselinePath, toBaseline(this.page.url(), links));
       console.info(`[BASELINE] snapshot rewritten with ${links.length} links → ${baselinePath}`);
-      return { missing: [], added: [] };
+      return { missing: [], missingVolatile: [], added: [] };
     }
 
     if (!baselineExists(baselinePath)) {
       test.skip(true, 'No link baseline captured yet. Run: npm run baseline:update');
-      return { missing: [], added: [] };
+      return { missing: [], missingVolatile: [], added: [] };
     }
 
     const baseline = loadBaseline(baselinePath);
-    const diff = diffAgainstBaseline(baseline, links);
+    const diff = diffAgainstBaseline(
+      baseline,
+      links,
+      volatileLinkMatcher(site.volatileLinkPatterns),
+    );
 
     await test.info().attach('link-baseline-diff.md', {
       body: formatDiff(baseline, diff, links.length),
@@ -116,12 +122,17 @@ export class LinkScanPage extends BasePage {
     for (const link of diff.missing) {
       console.info(`[BASELINE] MISSING "${link.text || '(no text)'}" → ${link.key}`);
     }
+    // Echoed, never failed: deals ending, news ageing off, promotions rotating.
+    for (const link of diff.missingVolatile) {
+      console.info(`[BASELINE] ROTATED "${link.text || '(no text)'}" → ${link.key}`);
+    }
     for (const link of diff.added) {
       console.info(`[BASELINE] ADDED   "${link.text || '(no text)'}" → ${link.key}`);
     }
     console.info(
       `[BASELINE] ${baseline.linkCount} at baseline, ${links.length} now `
-        + `(missing=${diff.missing.length} added=${diff.added.length})`,
+        + `(missing=${diff.missing.length} rotated=${diff.missingVolatile.length} `
+        + `added=${diff.added.length})`,
     );
 
     return diff;
